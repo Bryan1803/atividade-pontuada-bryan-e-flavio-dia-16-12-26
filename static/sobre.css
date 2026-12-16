@@ -7,7 +7,7 @@
 
 .body-sobre {
     background-color: #071324;
-    background-image: linear-gradient(rgba(7, 19, 36, 0.75), rgba(7, 19, 36, 0.85)), url("../static/img/bg-sobre.jpg");
+    background-image: linear-gradient(rgba(7, 19, 36, 0.35), rgba(7, 19, 36, 0.45)), url("../static/img/bg-sobre.jpg");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -54,28 +54,65 @@ header nav a:hover {
 }
 
 .conteudo-central {
-    background-color: rgba(13, 27, 48, 0.9);
-    border: 1px solid rgba(56, 189, 248, 0.25);
+    background-color: rgba(13, 27, 48, 0.88);
+    border: 1px solid rgba(56, 189, 248, 0.5);
     border-radius: 14px;
-    padding: 45px 50px;
-    max-width: 720px;
+    padding: 40px 45px;
+    max-width: 920px;
     width: 90%;
-    margin: auto;
+    margin: 30px auto;
     text-align: center;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 35px rgba(56, 189, 248, 0.18), 0 10px 30px rgba(0, 0, 0, 0.6);
 }
 
 .conteudo-central h1 {
     font-size: 32px;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
     color: #ffffff;
 }
 
-.conteudo-central p {
+.conteudo-central > p {
     font-size: 16px;
     line-height: 1.6;
     color: #cbd5e1;
-    margin-bottom: 12px;
+    margin-bottom: 14px;
+}
+
+.pilares {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card-pilar {
+    flex: 1;
+    background-color: rgba(7, 19, 36, 0.85);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 10px;
+    padding: 22px 18px;
+}
+
+.icone-pilar {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 0 auto 14px auto;
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    display: block;
+}
+
+.card-pilar h2 {
+    font-size: 20px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.card-pilar p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #cbd5e1;
+    margin: 0;
 }
 
 footer {
