@@ -7,9 +7,10 @@
 
 .body-index {
     background-color: #071324;
-    background-image: linear-gradient(rgba(7, 19, 36, 0.75), rgba(7, 19, 36, 0.85)), url("../static/img/bg-index.jpg");
+    background-image: linear-gradient(rgba(7, 19, 36, 0.75), rgba(7, 19, 36, 0.85)), url("../static/img/fundo.jpg");
     background-size: cover;
     background-position: center;
+    background-attachment: fixed;
     color: #ffffff;
     min-height: 100vh;
     display: flex;
@@ -24,6 +25,7 @@ header {
     padding: 15px 40px;
     background-color: rgba(10, 22, 40, 0.85);
     border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+    position: relative;
 }
 
 header img {
@@ -33,7 +35,9 @@ header img {
 }
 
 header nav {
-    margin: 0 auto;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
     display: flex;
     gap: 28px;
 }
